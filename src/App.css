@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bg_container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  justify-content: flex-end;
+  height: 50vh;
+  color: antiquewhite;
+}
+.search_Input {
+  background-color: transparent;
+  color: antiquewhite;
+  height: 30px;
+  margin: 25px;
+  border-radius: 3px;
+  border-style: solid;
+}
+
+.Card_Conatiner {
+  background-color: #152850;
+  background-size: cover;
+  color: antiquewhite;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+}
